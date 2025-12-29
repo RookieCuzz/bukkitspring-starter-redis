@@ -1,0 +1,12 @@
+com\cuzz\starter\bukkitspring\redis\autoconfigure\RedisDependencies.class
+com\cuzz\starter\bukkitspring\redis\internal\RedisExecutors.class
+com\cuzz\starter\bukkitspring\redis\internal\RedisClientFactory.class
+com\cuzz\starter\bukkitspring\redis\config\RedisSettings$EmptyConfigView.class
+com\cuzz\starter\bukkitspring\redis\api\RedisMode.class
+com\cuzz\starter\bukkitspring\redis\internal\DefaultRedisService.class
+com\cuzz\starter\bukkitspring\redis\config\RedisClusterSettings.class
+com\cuzz\starter\bukkitspring\redis\RedisStarter.class
+com\cuzz\starter\bukkitspring\redis\autoconfigure\RedisAutoConfiguration.class
+com\cuzz\starter\bukkitspring\redis\internal\RedisExecutors$NamedThreadFactory.class
+com\cuzz\starter\bukkitspring\redis\api\RedisService.class
+com\cuzz\starter\bukkitspring\redis\config\RedisSettings.class
